@@ -173,5 +173,6 @@ result = minimize(f, x0)
 print("Minimum value:", result.fun)
 print("At x =", result.x[0])
 ```
+Link to Colab file[Colab Link](https://colab.research.google.com/drive/1wHDol-VCXiHFuO4jcja44PUNwC08L0h1#scrollTo=Wv1vW3ujyQFq)
 
 

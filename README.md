@@ -1,1 +1,1 @@
-# 24BSE1211-A-Vector-Calculus-Diffl-Eqns-Experiments-Lab-1
+# 24BSE1211-A-Vector-Calculus-Diffl-Eqns

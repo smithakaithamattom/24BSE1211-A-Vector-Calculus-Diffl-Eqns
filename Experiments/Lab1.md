@@ -174,3 +174,4 @@ print("Minimum value:", result.fun)
 print("At x =", result.x[0])
 ```
 
+
